@@ -559,25 +559,15 @@ Contributions are welcome! Please follow these steps:
 - Add tests for new features
 - Update documentation
 
-## 📄 License
-
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
-
 ## 👨‍💻 Author
 
 **Your Name**
-- GitHub: [@yourusername](https://github.com/yourusername)
-- Email: your.email@example.com
-
-## 🙏 Acknowledgments
-
-- Laravel Framework Team
-- Tailwind CSS Team
-- All contributors and supporters
+- GitHub: [@visheshyadav](https://github.com/vishesh2408)
+- Email: visheshyadav62@gmail.com
 
 ## 📞 Support
 
-For support, email support@evently.com or create an issue in the GitHub repository.
+For support, email visheshyadav62@gmail.com or create an issue in the GitHub repository.
 
 ---
 
