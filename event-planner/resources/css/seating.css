@@ -1,0 +1,29 @@
+.seating-container {
+  /* Styles migrated from seating partial; scoped under .seating-container for safety */
+  font-family: sans-serif;
+  margin: 20px;
+  background-color: darkblue;
+  max-width: 800px;
+  margin: 0 auto;
+  background-color: #f8f0fb;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.seating-container h1 { font-size: 24px; font-weight: bold; margin-bottom: 20px; color: #333; }
+.add-link { display: inline-block; margin-bottom: 20px; color: #007bff; text-decoration: none; }
+.add-link:hover { text-decoration: underline; }
+.no-arrangements { color: #777; }
+
+table.seating-table { width: 100%; border-collapse: collapse; margin-top: 20px; border: 1px solid #ddd; border-radius: 4px; overflow: hidden; }
+thead tr { background-color: #f8f9fa; color: #495057; text-align: left; }
+th, td { padding: 12px 15px; border-bottom: 1px solid #eee; }
+tbody tr { background-color: yellow; }
+tbody tr:nth-child(even) { background-color: #f9f9f9; }
+tbody tr:hover { background-color: #e9ecef; }
+.actions a { color: #007bff; text-decoration: none; margin-right: 10px; }
+.actions a:hover { text-decoration: underline; }
+.actions form { display: inline; }
+.actions button { background: none; border: none; color: #dc3545; cursor: pointer; padding: 0; }
+.actions button:hover { text-decoration: underline; }

@@ -1,0 +1,2 @@
+<!-- seating styles moved to resources/css/seating.css and bundled via Vite -->
+<?php /**PATH C:\Users\hp\Desktop\SEM 6\Event-Planning-Plateform\event-planner\resources\views/partials/seating-styles.blade.php ENDPATH**/ ?>
